@@ -1,8 +1,1 @@
-- [TodoMD](https://github.com/ffabbr/TodoMD) - file-based todo app for macOS with native cloud sync
-- [Jomboree](https://github.com/ffabbr/jomboree) - share your frontend in seconds
-- [FPGA Simulator](https://github.com/ffabbr/fpga-vivado-simulator) - simulate Verilog on an FPGA board
-- [MacOS Automator Services](https://github.com/ffabbr/mac-automator-services) - improving macOS workflows
-- [Tiny Remarkable](https://github.com/ffabbr/tinyreMarkable) - access your reMarkable files from the mac menu bar
-- [Obsidian Study](https://github.com/ffabbr/obsidian-study-assist) - ai flashcards right in obsidian
-- [FTP Push](https://github.com/ffabbr/ftp-push) - upload to an ftp server through a nice tui
-- [Presentation Boilerplate](https://github.com/ffabbr/presentation-boilerplate) - create HTML presentation slides
+
